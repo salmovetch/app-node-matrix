@@ -19,8 +19,5 @@ jobs:
         with:
           node-version: ${{ matrix.node }}
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Run tests
-        run: npx jest
+      - run: npm install
+      - run: npm test
